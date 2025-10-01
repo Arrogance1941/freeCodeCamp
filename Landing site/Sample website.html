@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Ad Screens - Professional Installation Included | AdScreen Pro</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            color: #1a1a1a;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            background: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #1a1a1a;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #667eea;
+        }
+
+        .nav-cta {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white !important;
+            padding: 10px 24px;
+            border-radius: 25px;
+            font-weight: 600;
+        }
+
+        .nav-cta:hover {
+            color: white !important;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 40px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 56px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero .subheading {
+            font-size: 24px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+            font-weight: 500;
+        }
+
+        .hero-cta {
+            background: white;
+            color: #667eea;
+            padding: 18px 50px;
+            font-size: 20px;
+            font-weight: 700;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+            margin-bottom: 50px;
+        }
+
+        .hero-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        }
+
+        .video-container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.1);
+            padding: 60px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+        }
+
+        .video-placeholder {
+            background: rgba(0,0,0,0.3);
+            aspect-ratio: 16/9;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 72px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .video-placeholder:hover {
+            background: rgba(0,0,0,0.4);
+            transform: scale(1.02);
+        }
+
+        /* Social Proof */
+        .social-proof {
+            background: #f8f9fa;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .social-proof-grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .social-stat {
+            text-align: center;
+        }
+
+        .social-stat-number {
+            font-size: 48px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+        }
+
+        .social-stat-label {
+            font-size: 16px;
+            color: #666;
+            font-weight: 600;
+        }
+
+        /* Section Container */
+        .section {
+            padding: 100px 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-size: 48px;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 60px;
+            color: #1a1a1a;
+        }
+
+        /* Comparison Section */
+        .comparison {
+            background: white;
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .comparison-card {
+            padding: 40px;
+            border-radius: 16px;
+            text-align: center;
+        }
+
+        .comparison-card.old {
+            background: #ffe5e5;
+        }
+
+        .comparison-card.new {
+            background: #e5f5e5;
+        }
+
+        .comparison-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+        }
+
+        .comparison-card h3 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .comparison-card .subtitle {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .comparison-list {
+            list-style: none;
+            text-align: left;
+        }
+
+        .comparison-list li {
+            padding: 8px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .comparison-list li:before {
+            content: '•';
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .old .comparison-list li:before {
+            color: #dc3545;
+        }
+
+        .new .comparison-list li:before {
+            color: #28a745;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            background: #f8f9fa;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .benefit-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+        }
+
+        .benefit-card h3 {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .benefit-card p {
+            color: #666;
+            font-size: 16px;
+        }
+
+        /* How It Works */
+        .how-it-works {
+            background: white;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .step {
+            text-align: center;
+        }
+
+        .step-icon {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 16px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            color: white;
+            font-weight: 800;
+        }
+
+        .step h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .step p {
+            color: #666;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            background: #f8f9fa;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            position: relative;
+            transition: transform 0.3s;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .pricing-card.featured {
+            border: 3px solid #667eea;
+            transform: scale(1.05);
+        }
+
+        .pricing-tier {
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .pricing-amount {
+            font-size: 52px;
+            font-weight: 800;
+            color: #1a1a1a;
+            margin-bottom: 5px;
+        }
+
+        .pricing-period {
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .pricing-features li {
+            padding: 12px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .pricing-cta {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .pricing-cta:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        /* FAQ Section */
+        .faq {
+            background: white;
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .faq-question {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .faq-answer {
+            color: #666;
+            font-size: 16px;
+        }
+
+        /* Final CTA Section */
+        .final-cta {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 100px 40px;
+            text-align: center;
+        }
+
+        .final-cta h2 {
+            font-size: 48px;
+            font-weight: 800;
+            margin-bottom: 60px;
+        }
+
+        .final-cta-button {
+            background: white;
+            color: #667eea;
+            padding: 20px 60px;
+            font-size: 22px;
+            font-weight: 700;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .final-cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 60px 40px 30px;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: #999;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #333;
+            color: #999;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero .subheading {
+                font-size: 18px;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .pricing-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-card.featured {
+                transform: scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">AdScreen Pro</div>
+        <ul class="nav-links">
+            <li><a href="#benefits">Benefits</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact" class="nav-cta">Get Started</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Turn Any Space Into A Revenue-Generating Digital Billboard</h1>
+        <p class="subheading">Professional installation included. No hidden fees. Start advertising in 48 hours.</p>
+        <a href="#contact" class="hero-cta">Get Your Free Quote →</a>
+        
+        <div class="video-container">
+            <div class="video-placeholder">▶️</div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="social-proof">
+        <div class="social-proof-grid">
+            <div class="social-stat">
+                <div class="social-stat-number">500+</div>
+                <div class="social-stat-label">Screens Installed</div>
+            </div>
+            <div class="social-stat">
+                <div class="social-stat-number">98%</div>
+                <div class="social-stat-label">Customer Satisfaction</div>
+            </div>
+            <div class="social-stat">
+                <div class="social-stat-number">24hr</div>
+                <div class="social-stat-label">Support Response</div>
+            </div>
+            <div class="social-stat">
+                <div class="social-stat-number">3x</div>
+                <div class="social-stat-label">ROI Average</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="section comparison">
+        <h2 class="section-title">Stop Losing Customers to Outdated Advertising</h2>
+        <div class="comparison-grid">
+            <div class="comparison-card old">
+                <div class="comparison-icon">📄</div>
+                <h3>Old Way</h3>
+                <p class="subtitle">Traditional Signage</p>
+                <ul class="comparison-list">
+                    <li>Static, boring displays</li>
+                    <li>Expensive to update</li>
+                    <li>No engagement tracking</li>
+                    <li>Weather damage</li>
+                </ul>
+            </div>
+            <div class="comparison-card new">
+                <div class="comparison-icon">📺</div>
+                <h3>New Way</h3>
+                <p class="subtitle">Digital Ad Screens</p>
+                <ul class="comparison-list">
+                    <li>Dynamic, eye-catching content</li>
+                    <li>Update instantly from anywhere</li>
+                    <li>Real-time analytics</li>
+                    <li>Weather-resistant & durable</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="section benefits" id="benefits">
+        <h2 class="section-title">Everything You Need to Succeed</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon">🎯</div>
+                <h3>Capture More Attention</h3>
+                <p>High-brightness displays with 4K resolution ensure your message stands out, even in direct sunlight.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">⚙️</div>
+                <h3>Full Installation Service</h3>
+                <p>Our certified technicians handle everything from mounting to configuration. You just plug in and go.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">☁️</div>
+                <h3>Cloud-Based Control</h3>
+                <p>Update your content remotely through our intuitive dashboard. Schedule campaigns weeks in advance.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">📊</div>
+                <h3>Track Your Performance</h3>
+                <p>See exactly how many people view your ads with built-in analytics and engagement metrics.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">💰</div>
+                <h3>Increase Revenue</h3>
+                <p>Sell ad space to multiple businesses or showcase multiple products. One screen, unlimited earning potential.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon">🛡️</div>
+                <h3>Built to Last</h3>
+                <p>Commercial-grade screens with 50,000+ hour lifespan and comprehensive warranty protection.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section how-it-works" id="how-it-works">
+        <h2 class="section-title">Get Started in 3 Simple Steps</h2>
+        <div class="steps-grid">
+            <div class="step">
+                <div class="step-icon">1</div>
+                <h3>Free Consultation</h3>
+                <p>We assess your space and discuss your goals to recommend the perfect screen size and placement.</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">2</div>
+                <h3>Professional Installation</h3>
+                <p>Our team arrives on schedule, installs your screen, and trains you on the management system.</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">3</div>
+                <h3>Start Advertising</h3>
+                <p>Upload your content and start broadcasting immediately. Change your message anytime from any device.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section pricing" id="pricing">
+        <h2 class="section-title">Simple, Transparent Pricing</h2>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <div class="pricing-tier">Starter</div>
+                <div class="pricing-amount">$2,499</div>
+                <div class="pricing-period">one-time payment</div>
+                <ul class="pricing-features">
+                    <li>✓ 43" HD Display</li>
+                    <li>✓ Full Installation</li>
+                    <li>✓ Cloud Management</li>
+                    <li>✓ 1 Year Warranty</li>
+                    <li>✓ Email Support</li>
+                </ul>
+                <button class="pricing-cta">Get Started</button>
+            </div>
+            <div class="pricing-card featured">
+                <div class="pricing-tier">Professional</div>
+                <div class="pricing-amount">$4,999</div>
+                <div class="pricing-period">one-time payment</div>
+                <ul class="pricing-features">
+                    <li>✓ 55" 4K Display</li>
+                    <li>✓ Premium Installation</li>
+                    <li>✓ Advanced Analytics</li>
+                    <li>✓ 3 Year Warranty</li>
+                    <li>✓ Priority 24/7 Support</li>
+                </ul>
+                <button class="pricing-cta">Most Popular</button>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-tier">Enterprise</div>
+                <div class="pricing-amount">$9,999</div>
+                <div class="pricing-period">one-time payment</div>
+                <ul class="pricing-features">
+                    <li>✓ 75" 4K Display</li>
+                    <li>✓ Custom Installation</li>
+                    <li>✓ Multi-Screen Network</li>
+                    <li>✓ 5 Year Warranty</li>
+                    <li>✓ Dedicated Account Manager</li>
+                </ul>
+                <button class="pricing-cta">Contact Sales</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq" id="faq">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-list">
+            <div class="faq-item">
+                <div class="faq-question">Is installation really included?</div>
+                <div class="faq-answer">Yes! Professional installation is completely included in all our packages. Our technicians handle mounting, wiring, setup, and training.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How long does installation take?</div>
+                <div class="faq-answer">Most installations are completed within 2-4 hours. We work efficiently to minimize disruption to your business.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Can I update content myself?</div>
+                <div class="faq-answer">Absolutely! Our cloud-based platform is designed for ease of use. Upload images, videos, or create playlists in minutes from any device.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What if the screen needs repairs?</div>
+                <div class="faq-answer">All packages include comprehensive warranty coverage. We provide fast repairs or replacement to keep your advertising running smoothly.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you offer financing options?</div>
+                <div class="faq-answer">Yes! We partner with leading financing providers to offer flexible payment plans that fit your budget. Contact us to learn more.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta" id="contact">
+        <h2>Ready to Transform Your Advertising?</h2>
+        <a href="mailto:sales@adscreenpro.com" class="final-cta-button">Schedule Your Free Consultation</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>AdScreen Pro</h4>
+                <p style="color: #999;">Professional digital signage solutions for businesses of all sizes.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Product</h4>
+                <ul class="footer-links">
+                    <li><a href="#benefits">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul class="footer-links">
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">Contact Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Company</h4>
+                <ul class="footer-links">
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 AdScreen Pro. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
